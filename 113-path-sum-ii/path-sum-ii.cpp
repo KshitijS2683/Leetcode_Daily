@@ -11,7 +11,7 @@
  */
 class Solution {
 public:
-    void paths(TreeNode* root, int targetSum,int curr,vector<int> current,vector<vector<int>> &ans)
+    void paths(TreeNode* root, int targetSum,int curr,vector<int> &current,vector<vector<int>> &ans)
     {
         if(root != NULL)
         {
@@ -29,6 +29,7 @@ public:
             {
                 paths(root->right,targetSum,curr,current,ans);
             }
+            current.pop_back();
         }
 
     }
